@@ -1,5 +1,5 @@
-## **Nombre del grupo**: 
+## Nombre del grupo
 Hijos de Jobs 
 
-## **Nombre del proyecto**: 
+## Nombre del proyecto
 Hang Out 
